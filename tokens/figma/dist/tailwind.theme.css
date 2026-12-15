@@ -86,12 +86,12 @@
   --color-ui-shell-white: var(--ui-shell-white);
   --shadow-ui-shell-selected-left: var(--ui-shell-selected-left);
   --shadow-ui-shell-border-bottom: var(--ui-shell-border-bottom);
-  --color-ui-shell-gray-80: var(--ui-shell-gray-80);
   --color-ui-shell-gray-20: var(--ui-shell-gray-20);
   --shadow-ui-shell-border-left: var(--ui-shell-border-left);
   --color-ui-shell-gray-90: var(--ui-shell-gray-90);
   --color-ui-shell-gray-10: var(--ui-shell-gray-10);
   --color-ui-shell-gray-70: var(--ui-shell-gray-70);
+  --color-ui-shell-gray-80: var(--ui-shell-gray-80);
   --shadow-focus-outer-border-all: var(--focus-outer-border-all);
   --shadow-error-inner-border-all: var(--error-inner-border-all);
   --shadow-content-switcher-inner-top-left-bottom: var(--content-switcher-inner-top-left-bottom);
@@ -119,8 +119,8 @@
   --color-notifications-green-10: var(--notifications-green-10);
   --color-notifications-blue-10: var(--notifications-blue-10);
   --color-notifications-support-03-border: var(--notifications-support-03-border);
-  --color-notifications-red-60-border: var(--notifications-red-60-border);
   --color-notifications-red-10: var(--notifications-red-10);
+  --color-notifications-red-60-border: var(--notifications-red-60-border);
   --color-tag-warm-gray-hover: var(--tag-warm-gray-hover);
   --color-tag-purple-hover: var(--tag-purple-hover);
   --color-tag-purple-text: var(--tag-purple-text);
@@ -151,10 +151,6 @@
   --color-tag-blue-text: var(--tag-blue-text);
   --color-tag-teal-hover: var(--tag-teal-hover);
   --color-tag-green-text: var(--tag-green-text);
-  --color-inverse-support-inverse-support-03: var(--inverse-support-inverse-support-03);
-  --color-inverse-support-inverse-support-04: var(--inverse-support-inverse-support-04);
-  --color-inverse-support-inverse-support-02: var(--inverse-support-inverse-support-02);
-  --color-inverse-support-inverse-support-01: var(--inverse-support-inverse-support-01);
   --color-base: var(--base-text);
   --color-base-bg: var(--base-bg);
   --color-base-icon: var(--base-icon);
@@ -176,8 +172,8 @@
   --color-disabled-disabled-03: var(--disabled-disabled-03);
   --color-disabled-disabled-02: var(--disabled-disabled-02);
   --color-link-visited-link: var(--link-visited-link);
-  --color-link-link-02: var(--link-link-02);
   --color-link-link-01: var(--link-link-01);
+  --color-link-link-02: var(--link-link-02);
   --color-ui-ui-02: var(--ui-ui-02);
   --color-ui-ui-05: var(--ui-ui-05);
   --color-ui-decorative-01: var(--ui-decorative-01);
@@ -211,6 +207,10 @@
   --color-support-support-03: var(--support-support-03);
   --color-support-support-04: var(--support-support-04);
   --color-focus-focus: var(--focus-focus);
+  --color-inverse-support-inverse-support-04: var(--inverse-support-inverse-support-04);
+  --color-inverse-support-inverse-support-01: var(--inverse-support-inverse-support-01);
+  --color-inverse-support-inverse-support-03: var(--inverse-support-inverse-support-03);
+  --color-inverse-support-inverse-support-02: var(--inverse-support-inverse-support-02);
   --color-highlight-highlight: var(--highlight-highlight);
   --color-background-ui-background: var(--background-ui-background);
 }

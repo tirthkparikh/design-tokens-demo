@@ -110,12 +110,12 @@ const tokens = {
     "White": "#ffffff",
     "Selected left": "inset 3px 0px 0px 0px #4589ff",
     "Border bottom": "inset 0px -1px 0px 0px #393939",
-    "Gray 80": "#393939",
     "Gray 20": "#e0e0e0",
     "Border left": "inset 1px 0px 0px 0px #393939",
     "Gray 90": "#262626",
     "Gray 10": "#f4f4f4",
-    "Gray 70": "#525252"
+    "Gray 70": "#525252",
+    "Gray 80": "#393939"
   },
   "Focus - Outer": {
     "Border all": "0px 0px 0px 2px #0f62fe"
@@ -161,8 +161,8 @@ const tokens = {
     "Green 10": "#defbe6",
     "Blue 10": "#edf5ff",
     "Support-03 border": "#f1c21b4d",
-    "Red 60 border": "#da1e284d",
-    "Red 10": "#fff1f1"
+    "Red 10": "#fff1f1",
+    "Red 60 border": "#da1e284d"
   },
   "Tag": {
     "Warm gray-hover": "#d8d0cf",
@@ -195,12 +195,6 @@ const tokens = {
     "Blue text": "#2e03bd",
     "Teal-hover": "#0ee2e2",
     "Green text": "#0e6027"
-  },
-  "Inverse Support": {
-    "inverse-support-03": "#f1c21b",
-    "inverse-support-04": "#334fe3",
-    "inverse-support-02": "#00b9c4",
-    "inverse-support-01": "#e52900"
   },
   "Base": {
     "Text": "#150080",
@@ -236,8 +230,8 @@ const tokens = {
   },
   "Link": {
     "visited-link": "#8a3ffc",
-    "link-02": "#2e03bd",
-    "link-01": "#3904e9"
+    "link-01": "#3904e9",
+    "link-02": "#2e03bd"
   },
   "UI": {
     "ui-02": "#ffffff",
@@ -295,6 +289,12 @@ const tokens = {
   },
   "Focus": {
     "focus": "#3904e9"
+  },
+  "Inverse Support": {
+    "inverse-support-04": "#334fe3",
+    "inverse-support-01": "#e52900",
+    "inverse-support-03": "#f1c21b",
+    "inverse-support-02": "#00b9c4"
   },
   "Highlight": {
     "highlight": "#aac2fe"
@@ -417,12 +417,12 @@ const vars = {
     "White": "var(--ui-shell-white)",
     "Selected left": "var(--ui-shell-selected-left)",
     "Border bottom": "var(--ui-shell-border-bottom)",
-    "Gray 80": "var(--ui-shell-gray-80)",
     "Gray 20": "var(--ui-shell-gray-20)",
     "Border left": "var(--ui-shell-border-left)",
     "Gray 90": "var(--ui-shell-gray-90)",
     "Gray 10": "var(--ui-shell-gray-10)",
-    "Gray 70": "var(--ui-shell-gray-70)"
+    "Gray 70": "var(--ui-shell-gray-70)",
+    "Gray 80": "var(--ui-shell-gray-80)"
   },
   "Focus - Outer": {
     "Border all": "var(--focus-outer-border-all)"
@@ -468,8 +468,8 @@ const vars = {
     "Green 10": "var(--notifications-green-10)",
     "Blue 10": "var(--notifications-blue-10)",
     "Support-03 border": "var(--notifications-support-03-border)",
-    "Red 60 border": "var(--notifications-red-60-border)",
-    "Red 10": "var(--notifications-red-10)"
+    "Red 10": "var(--notifications-red-10)",
+    "Red 60 border": "var(--notifications-red-60-border)"
   },
   "Tag": {
     "Warm gray-hover": "var(--tag-warm-gray-hover)",
@@ -502,12 +502,6 @@ const vars = {
     "Blue text": "var(--tag-blue-text)",
     "Teal-hover": "var(--tag-teal-hover)",
     "Green text": "var(--tag-green-text)"
-  },
-  "Inverse Support": {
-    "inverse-support-03": "var(--inverse-support-inverse-support-03)",
-    "inverse-support-04": "var(--inverse-support-inverse-support-04)",
-    "inverse-support-02": "var(--inverse-support-inverse-support-02)",
-    "inverse-support-01": "var(--inverse-support-inverse-support-01)"
   },
   "Base": {
     "Text": "var(--base-text)",
@@ -543,8 +537,8 @@ const vars = {
   },
   "Link": {
     "visited-link": "var(--link-visited-link)",
-    "link-02": "var(--link-link-02)",
-    "link-01": "var(--link-link-01)"
+    "link-01": "var(--link-link-01)",
+    "link-02": "var(--link-link-02)"
   },
   "UI": {
     "ui-02": "var(--ui-ui-02)",
@@ -602,6 +596,12 @@ const vars = {
   },
   "Focus": {
     "focus": "var(--focus-focus)"
+  },
+  "Inverse Support": {
+    "inverse-support-04": "var(--inverse-support-inverse-support-04)",
+    "inverse-support-01": "var(--inverse-support-inverse-support-01)",
+    "inverse-support-03": "var(--inverse-support-inverse-support-03)",
+    "inverse-support-02": "var(--inverse-support-inverse-support-02)"
   },
   "Highlight": {
     "highlight": "var(--highlight-highlight)"
