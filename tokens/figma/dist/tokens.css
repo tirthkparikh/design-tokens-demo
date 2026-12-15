@@ -85,12 +85,12 @@
   --ui-shell-white: #ffffff;
   --ui-shell-selected-left: inset 3px 0px 0px 0px #4589ff;
   --ui-shell-border-bottom: inset 0px -1px 0px 0px #393939;
-  --ui-shell-gray-80: #393939;
   --ui-shell-gray-20: #e0e0e0;
   --ui-shell-border-left: inset 1px 0px 0px 0px #393939;
   --ui-shell-gray-90: #262626;
   --ui-shell-gray-10: #f4f4f4;
   --ui-shell-gray-70: #525252;
+  --ui-shell-gray-80: #393939;
   --focus-outer-border-all: 0px 0px 0px 2px #0f62fe;
   --error-inner-border-all: inset 0px 0px 0px 2px #da1e28;
   --content-switcher-inner-top-left-bottom: inset 0px 1px 0px 0px #161616, inset 0px -1px 0px 0px #161616, inset 1px 0px 0px 0px #161616;
@@ -118,8 +118,8 @@
   --notifications-green-10: #defbe6;
   --notifications-blue-10: #edf5ff;
   --notifications-support-03-border: #f1c21b4d;
-  --notifications-red-60-border: #da1e284d;
   --notifications-red-10: #fff1f1;
+  --notifications-red-60-border: #da1e284d;
   --tag-warm-gray-hover: #d8d0cf;
   --tag-purple-hover: #dcc7ff;
   --tag-purple-text: #6929c4;
@@ -150,10 +150,6 @@
   --tag-blue-text: #2e03bd;
   --tag-teal-hover: #0ee2e2;
   --tag-green-text: #0e6027;
-  --inverse-support-inverse-support-03: #f1c21b;
-  --inverse-support-inverse-support-04: #334fe3;
-  --inverse-support-inverse-support-02: #00b9c4;
-  --inverse-support-inverse-support-01: #e52900;
   --base-text: #150080;
   --base-bg: #cabfff;
   --base-icon: #150080;
@@ -175,8 +171,8 @@
   --disabled-disabled-03: #8d8d8d;
   --disabled-disabled-02: #c6c6c6;
   --link-visited-link: #8a3ffc;
-  --link-link-02: #2e03bd;
   --link-link-01: #3904e9;
+  --link-link-02: #2e03bd;
   --ui-ui-02: #ffffff;
   --ui-ui-05: #161616;
   --ui-decorative-01: #e0e0e0;
@@ -210,6 +206,10 @@
   --support-support-03: #f1c21b;
   --support-support-04: #2e03bd;
   --focus-focus: #3904e9;
+  --inverse-support-inverse-support-04: #334fe3;
+  --inverse-support-inverse-support-01: #e52900;
+  --inverse-support-inverse-support-03: #f1c21b;
+  --inverse-support-inverse-support-02: #00b9c4;
   --highlight-highlight: #aac2fe;
   --background-ui-background: #ffffff;
   --gradient-gradient: linear-gradient(90deg, #f4f4f400 0%, #f4f4f4 100%);
